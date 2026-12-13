@@ -383,11 +383,6 @@
   "usikker": false,
   "videos": [
    {
-    "id": "rRpomovPwL8",
-    "title": "Vi testet 7 nye bobiler. Hvilken vil vi ha?",
-    "date": "2026-11-29"
-   },
-   {
     "id": "qK0aBbmPdEc",
     "title": "VI REISER TIL OSLO! DEN BESTE PIZZAEN?",
     "date": "2024-02-11"
@@ -2356,6 +2351,36 @@
     "id": "fgdtDhkHp9s",
     "title": "STORMEN jagde oss bort. Nå er vi tilbake",
     "date": "2026-11-22"
+   }
+  ]
+ },
+ {
+  "name": "Hakadal – Bobilkjeden",
+  "country": "no",
+  "type": "sted",
+  "lat": 60.1031,
+  "lng": 10.8705,
+  "usikker": false,
+  "videos": [
+   {
+    "id": "rRpomovPwL8",
+    "title": "Sunantha ELSKER denne bobilen. Morten er usikker",
+    "date": "2026-11-29"
+   }
+  ]
+ },
+ {
+  "name": "Ullareds Camping",
+  "country": "se",
+  "type": "camping",
+  "lat": 57.1272,
+  "lng": 12.6995,
+  "usikker": false,
+  "videos": [
+   {
+    "id": "WD8vFe6pLHQ",
+    "title": "Bobilhelg på Ullared: stellplass for 120 kr",
+    "date": "2026-12-06"
    }
   ]
  }
