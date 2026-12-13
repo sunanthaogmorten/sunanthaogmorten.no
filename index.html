@@ -285,6 +285,20 @@
   .bundle p s { opacity: .7; }
   .bundle p b { color: #fff; }
   .bundle-btn { background: #fff; color: var(--ink); white-space: nowrap; }
+  /* Svenske hefter */
+  .sv-row { margin-top: 18px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px 22px; align-items: center;
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; }
+  .sv-flag { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+  .sv-flag > span { font-size: 1.6rem; line-height: 1; }
+  .sv-flag small { display: block; font-weight: 500; color: var(--muted); font-size: .85rem; }
+  .sv-links { display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+  .sv-links .btn { padding: 10px 18px; font-size: .92rem; background: #fff; border: 1px solid var(--line); color: var(--ink); box-shadow: none; }
+  .sv-links .btn b { font-weight: 800; margin-left: 4px; }
+  .sv-links .btn.sv-both { background: var(--ink); color: #fff; border-color: var(--ink); }
+  @media (max-width: 640px) {
+    .sv-row { grid-template-columns: 1fr; text-align: center; }
+    .sv-flag, .sv-links { justify-content: center; }
+  }
   .books-foot { margin-top: 18px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
   .books-foot .collab-note { margin-top: 0; }
   @media (max-width: 980px) { .books { grid-template-columns: 1fr; } }
@@ -583,6 +597,16 @@
         <p data-en="25 recipes – Thai food, cakes and desserts. &lt;s&gt;249 NOK&lt;/s&gt; &lt;b&gt;199 NOK&lt;/b&gt;">25 oppskrifter – thaimat, kaker og desserter. <s>249 kr</s> <b>199 kr</b></p>
       </div>
       <a class="btn bundle-btn payhip-buy-button" href="https://payhip.com/b/q9K0b" data-theme="none" data-product="q9K0b" data-en="Buy both – 199 NOK">Kjøp begge – 199 kr</a>
+    </div>
+
+    <!-- Svenske utgaver. PAYHIP: Thailändska kök = 6MOT7, Sött och gott = cVICk, begge = cewEG. Står på svensk uansett språkvalg. -->
+    <div class="sv-row reveal" lang="sv">
+      <div class="sv-flag"><span aria-hidden="true">🇸🇪</span><div>Finns även på svenska<small>Samma recept, översatta till svenska</small></div></div>
+      <div class="sv-links">
+        <a class="btn payhip-buy-button" href="https://payhip.com/b/6MOT7" data-theme="none" data-product="6MOT7">Thailändska kök <b>150 kr</b></a>
+        <a class="btn payhip-buy-button" href="https://payhip.com/b/cVICk" data-theme="none" data-product="cVICk">Sött och gott <b>99 kr</b></a>
+        <a class="btn sv-both payhip-buy-button" href="https://payhip.com/b/cewEG" data-theme="none" data-product="cewEG">Båda häftena <b>199 kr</b></a>
+      </div>
     </div>
 
     <div class="books-foot">
